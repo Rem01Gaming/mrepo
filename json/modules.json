@@ -9,7 +9,7 @@
   "description": "A collection of handy tools and tweaks for your Android device \u2728",
   "metadata": {
     "version": 1,
-    "timestamp": 1796013436.345085
+    "timestamp": 1796059832.824165
   },
   "modules": [
     {
@@ -372,7 +372,7 @@
         "action": true,
         "webroot": true
       },
-      "stars": 364,
+      "stars": 363,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,

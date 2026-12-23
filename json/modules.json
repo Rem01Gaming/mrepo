@@ -9,14 +9,14 @@
   "description": "A collection of handy tools and tweaks for your Android device \u2728",
   "metadata": {
     "version": 1,
-    "timestamp": 1798029943.174175
+    "timestamp": 1798064372.542842
   },
   "modules": [
     {
       "id": "COPG",
       "name": "\u2728 COPG SPOOF \u2728",
-      "version": "7.9.5",
-      "versionCode": 795,
+      "version": "7.9.6",
+      "versionCode": 796,
       "author": "AlirezaParsi",
       "description": "Spoof your device for games/apps to unlock new features. Website: https://vendors.copg.my",
       "donate": "https://t.me/COPG_module/72",
@@ -45,8 +45,8 @@
       },
       "verified": false,
       "added": 0,
-      "timestamp": 1798027781.0,
-      "size": 12398456,
+      "timestamp": 1798060646.0,
+      "size": 12389592,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.SEPOLICY",
@@ -228,6 +228,14 @@
           "zipUrl": "https://mrepo.rem01gaming.dev/modules/COPG/7.9.5_795.zip",
           "changelog": "https://mrepo.rem01gaming.dev/modules/COPG/7.9.5_795.md",
           "size": 12398456
+        },
+        {
+          "timestamp": 1798060646.0,
+          "version": "7.9.6",
+          "versionCode": 796,
+          "zipUrl": "https://mrepo.rem01gaming.dev/modules/COPG/7.9.6_796.zip",
+          "changelog": "https://mrepo.rem01gaming.dev/modules/COPG/7.9.6_796.md",
+          "size": 12389592
         }
       ]
     },
@@ -273,7 +281,7 @@
         "webroot": true,
         "apks": true
       },
-      "stars": 550,
+      "stars": 552,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,

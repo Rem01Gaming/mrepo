@@ -161,6 +161,14 @@
       "zipUrl": "https://mrepo.rem01gaming.dev/modules/COPG/7.9.5_795.zip",
       "changelog": "https://mrepo.rem01gaming.dev/modules/COPG/7.9.5_795.md",
       "size": 12398456
+    },
+    {
+      "timestamp": 1798060646.0,
+      "version": "7.9.6",
+      "versionCode": 796,
+      "zipUrl": "https://mrepo.rem01gaming.dev/modules/COPG/7.9.6_796.zip",
+      "changelog": "https://mrepo.rem01gaming.dev/modules/COPG/7.9.6_796.md",
+      "size": 12389592
     }
   ]
 }

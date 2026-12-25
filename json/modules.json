@@ -9,16 +9,16 @@
   "description": "A collection of handy tools and tweaks for your Android device \u2728",
   "metadata": {
     "version": 1,
-    "timestamp": 1798169475.008328
+    "timestamp": 1798202547.986594
   },
   "modules": [
     {
       "id": "COPG",
       "name": "\u2728 COPG SPOOF \u2728",
-      "version": "7.9.6",
-      "versionCode": 796,
+      "version": "7.9.7",
+      "versionCode": 797,
       "author": "AlirezaParsi",
-      "description": "Spoof your device for games/apps to unlock new features. Website: https://vendors.copg.my",
+      "description": "Advanced Android Customization & Spoofing. Website: https://vendors.copg.my",
       "donate": "https://t.me/COPG_module/72",
       "support": "https://t.me/TheAOSP",
       "license": "Apache-2.0 license",
@@ -45,8 +45,8 @@
       },
       "verified": false,
       "added": 0,
-      "timestamp": 1798060646.0,
-      "size": 12389592,
+      "timestamp": 1798200506.0,
+      "size": 12133128,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.SEPOLICY",
@@ -236,6 +236,14 @@
           "zipUrl": "https://mrepo.rem01gaming.dev/modules/COPG/7.9.6_796.zip",
           "changelog": "https://mrepo.rem01gaming.dev/modules/COPG/7.9.6_796.md",
           "size": 12389592
+        },
+        {
+          "timestamp": 1798200506.0,
+          "version": "7.9.7",
+          "versionCode": 797,
+          "zipUrl": "https://mrepo.rem01gaming.dev/modules/COPG/7.9.7_797.zip",
+          "changelog": "https://mrepo.rem01gaming.dev/modules/COPG/7.9.7_797.md",
+          "size": 12133128
         }
       ]
     },
@@ -281,7 +289,7 @@
         "webroot": true,
         "apks": true
       },
-      "stars": 553,
+      "stars": 552,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
